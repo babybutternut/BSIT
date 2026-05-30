@@ -2,3 +2,18 @@
 !*/
 !**/src/**
 !.gitignore
+/102 - 04PerformanceTask1/nbproject/private/
+/102 - 04PerformanceTask1/build/
+/102 - 05Laboratory1/nbproject/private/
+/102 - 05Laboratory1/build/
+/102 - 06Laboratory1/nbproject/private/
+/102 - 06Laboratory1/build/
+/test/nbproject/private/
+/test/build/
+/test/dist/
+/102 - 06PerformanceTask1/nbproject/private/
+/102 - 06PerformanceTask1/build/
+/102 - 07Laboratory1/nbproject/private/
+/102 - 07Laboratory1/build/
+/generics/nbproject/private/
+/generics/build/
